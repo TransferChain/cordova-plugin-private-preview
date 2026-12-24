@@ -1,0 +1,14 @@
+{
+  "name": "cordova-plugin-private-preview",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TransferChain app-switcher preview protection",
+  "license": "MIT",
+  "cordova": {
+    "id": "cordova-plugin-private-preview",
+    "platforms": [
+      "android",
+      "ios"
+    ]
+  }
+}
