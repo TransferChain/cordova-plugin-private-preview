@@ -29,9 +29,10 @@ the app. See [behavior and limits](docs/API.md).
 ## Validation status
 
 - Android: the native host test passes. On an Android 17 (API 37) emulator, on
-  2026-12-24, no content was visible in recents opened by key, by gesture and from
-  the home screen; the page returned with the app and stayed readable in split
-  screen. Physical devices and older Android versions have not been tested.
+  2026-12-24, the instrumentation test passed and the app card was blank in recents
+  opened by key, by gesture and from the home screen; the page returned with the app
+  and stayed readable in split screen. Physical devices and older Android versions
+  have not been tested.
 - iOS: an XCTest source is available, but macOS/Xcode execution has not yet been
   completed; verified iOS behavior is not claimed.
 

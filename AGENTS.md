@@ -21,7 +21,8 @@ Hides app content in the system app switcher on Android and iOS.
 - [plugin.xml](plugin.xml): native registration with `onload`.
 - [Android implementation](src/android/PrivatePreview.java).
 - [iOS implementation](src/ios/PrivatePreview.swift).
-- [Test sources](tests/): Android host test and iOS XCTest source.
+- [Test sources](tests/): registration, Android host and instrumentation tests, iOS
+  XCTest source.
 
 Keep this usable as an independent Cordova plugin. Do not import application code,
 stores or private SDKs.
@@ -43,7 +44,8 @@ stores or private SDKs.
 
 ## Validation workflow
 
-Run the host test from [TESTING](docs/TESTING.md). iOS needs macOS/Xcode. Report
+Run the registration and host tests from [TESTING](docs/TESTING.md), and the
+instrumentation test for Android behavior changes. iOS needs macOS/Xcode. Report
 exact checks run, failures, skipped cases and remaining gates. Preparation is not
 execution. Never claim iOS or a device verified without its evidence.
 

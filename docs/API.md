@@ -29,6 +29,9 @@ native dialogs that other plugins open.
 
 - Screenshots and screen recording are not blocked.
 - The app is not locked; whoever opens it sees its last page.
+- Android: the cover is drawn after the focus is lost. When recents opens from inside
+  the app, the page can stay visible for the first frames of the opening animation
+  (about 60 ms on an Android 17 emulator).
 - The system keyboard can stay visible above the cover on iOS.
 - In Android split screen the live window stays visible in recents.
 
